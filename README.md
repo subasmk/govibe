@@ -36,7 +36,7 @@ Travellers find out the real situation only after they arrive: fog on the road, 
 | AI | Google Gemini with a grounded fallback |
 | Hosting | Vercel (frontend), AWS (backend) |
 
-20 responsive pages, 8 API route groups.
+19 responsive pages, 9 API route groups.
 
 ## Status
 
